@@ -1,0 +1,21 @@
+{
+  "name": "native-app",
+  "version": "1.0.0",
+  "description": "Platform for creating native apps using Claude AI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "native-app",
+    "claude",
+    "ai"
+  ],
+  "author": "KHA871",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "dotenv": "^16.0.3"
+  }
+}
